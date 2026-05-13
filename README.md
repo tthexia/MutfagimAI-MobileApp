@@ -62,12 +62,11 @@ Kullanıcılar mobil uygulama üzerinden yemek seçimi yapabilir, robotu kontrol
 
 - Kotlin
 - Android Studio
-- Firebase
+- MongoDB Atlas
 - Bulut Veritabanı
 - Python
 - Görüntü İşleme
 - Yapay Zeka
-- Gömülü Sistemler
 - UI/UX Tasarımı
 
 ---
